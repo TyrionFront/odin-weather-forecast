@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+  </head>
+  <body>
+    <div id="app" class="app">
+      <header class="header">
+        <h1 class="app-title">Weather Forecast</h1>
+        <div class="search-container">
+          <form id="search-form" class="search-form">
+            <input
+              type="text"
+              id="location-input"
+              class="location-input"
+              placeholder="Search city, zip code, or address..."
+              autocomplete="off"
+            />
+            <button type="submit" class="search-btn">Search</button>
+          </form>
+          <div class="unit-toggle">
+            <button id="unit-btn" class="unit-btn" data-unit="C">Switch to °F</button>
+          </div>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content">
+        <div id="loading" class="loading hidden">
+          <div class="spinner"></div>
+          <p>Fetching weather data...</p>
+        </div>
+
+        <div id="error-msg" class="error-msg hidden"></div>
+
+        <div id="weather-display" class="weather-display hidden">
+          <div class="current-weather card">
+            <div class="location-info">
+              <h2 id="location-name" class="location-name"></h2>
+              <p id="weather-desc" class="weather-desc"></p>
+            </div>
+            <div class="temp-info">
+              <span id="weather-emoji" class="weather-emoji"></span>
+              <span id="current-temp" class="current-temp"></span>
+            </div>
+            <div class="weather-details">
+              <div class="detail-item">
+                <span class="detail-label">Feels like</span>
+                <span id="feels-like" class="detail-value"></span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">High / Low</span>
+                <span id="high-low" class="detail-value"></span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Humidity</span>
+                <span id="humidity" class="detail-value"></span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Wind</span>
+                <span id="wind-speed" class="detail-value"></span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">UV Index</span>
+                <span id="uv-index" class="detail-value"></span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Visibility</span>
+                <span id="visibility" class="detail-value"></span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Sunrise</span>
+                <span id="sunrise" class="detail-value"></span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">Sunset</span>
+                <span id="sunset" class="detail-value"></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="forecast-section">
+            <h3 class="forecast-title">7-Day Forecast</h3>
+            <div id="forecast-grid" class="forecast-grid"></div>
+          </div>
+        </div>
+
+        <div id="welcome-msg" class="welcome-msg">
+          <div class="welcome-icon">🌍</div>
+          <p>Enter a location above to get the weather forecast</p>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
